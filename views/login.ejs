@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Loader -->
+
+    <div id="loader">
+        <div class="dots-loader">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- Login Box -->
+
+    <div class="login-box">
+
+        <h1>Login</h1>
+
+        <form action="/login" method="POST">
+
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <input type="password" name="password" placeholder="Enter Password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+
+    <div id="loader">
+        <div class="dots-loader">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    <script>
+        const form = document.querySelector("form");
+    
+        form.addEventListener("submit", function () {
+    
+            document.getElementById("loader").style.display = "flex";
+    
+            setTimeout(() => {
+                form.submit();
+            }, 2500);
+    
+        });
+    </script>
+
+</body>
+</html>
+</html>
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="login-page">
+
+    <div class="login-container">
+
+        <form class="login-box" action="/login" method="POST">
+
+            <h1>Login</h1>
+
+            <input
+            type="email"
+            name="email"
+            placeholder="Enter Email"
+            required>
+
+            <input
+            type="password"
+            name="password"
+            placeholder="Enter Password"
+            required>
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>-->

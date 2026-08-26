@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<h1>Student Management System</h1>
+<a href="/student" class="btn">Back</a>
+
+<table>
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Course</th>
+        <th>Age</th>
+        <th>Actions</th>
+    </tr>
+
+    <% for(let student of students) { %>
+
+    <tr>
+        <td><%= student.id %></td>
+        <td><%= student.name %></td>
+        <td><%= student.email %></td>
+        <td><%= student.course %></td>
+        <td><%= student.age %></td>
+
+        <td>
+            <form action="/delete/<%= student.id %>?_method=DELETE" method="POST">
+                <button type="submit">Delete</button>
+            </form>
+        </td>
+    </tr>
+
+    <% } %>
+
+</table>
+
+</body>
+</html>
+<!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<h1>Student Management System</h1>
+
+<a href="/addstudent" class="btn">Add Student</a>
+
+<table>
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Course</th>
+        <th>Age</th>
+        <th>Actions</th>
+    </tr>
+
+    <% for(student of students) { %>
+
+    <tr>
+        <td><%= student.id %></td>
+        <td><%= student.name %></td>
+        <td><%= student.email %></td>
+        <td><%= student.course %></td>
+        <td><%= student.age %></td>
+
+        <td>
+            <form method="GET" action="/students/<%= student.id %>/edit">
+               <button>edit</button>
+
+            </form>
+            
+
+            <form action="/students/<%= student.id %>?_method=DELETE" method="POST">
+                <button type="submit">Delete</button>
+            </form>
+        </td>
+    </tr>
+
+    <% } %>
+
+</table>
+
+</body>
+</html>-->

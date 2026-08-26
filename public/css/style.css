@@ -1,0 +1,624 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  /* display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; */
+}
+
+/* Top Bar */
+.top-bar {
+  background: #0d1b3d;
+  color: white;
+  padding: 10px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-bar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 14px;
+}
+
+.top-bar a:hover {
+  color: orange;
+}
+
+/* Header */
+.main-header {
+  background: #13254b;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.logo-section h1 {
+  font-size: 35px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo-section p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.logo img {
+  width: 120px;
+}
+
+.punjabi-title h2 {
+  font-size: 32px;
+}
+
+/* Navbar */
+.navbar {
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+  transition: 0.3;
+}
+
+.navbar a:hover {
+  color: orange;
+
+}
+
+/* Notice Strip */
+.notice-strip {
+  background: orange;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5),url('../images/campus photo.jpg'));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+
+
+  /* position: absolute;
+  top: 50%;
+  left:50%;
+  width: 100%;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  transform: translate(-50%,-50%);
+  margin: 0;
+  padding: 0;
+  text-shadow: 2px 2px 10px black;
+  z-index:2; */
+
+  .overlay{
+    position: absolute;
+    margin: 0;
+    top: 30%;
+    left: 50%;
+    width: 100%;
+    display: flex;
+    transform: translate(-50%, -50%);
+    align-items:center;
+    flex-direction: column;
+    padding-top: 100px;
+    /* background: rgba(0,0,0,0.5); */
+    padding: 25px 50px;
+    border-radius: 10px;
+    text-shadow: 2px 2px 0px black;
+    color: white;
+    text-align: center;
+    z-index: 2;
+}
+
+
+.overlay h3 {
+  font-size: 45px;
+}
+
+.overlay p {
+  font-size: 22px;
+}
+
+.overlay h1 {
+  font-size: 55px;
+  color: white;
+}
+.hero img{
+  display: block;
+  width:100%;
+  height: auto;
+  filter: brightness(40%);
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+
+  .main-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .overlay h1 {
+    font-size: 35px;
+  }
+
+  .overlay h3 {
+    font-size: 28px;
+  }
+}
+/* LOGIN SECTION */
+
+.login-container {
+position: absolute;
+  top:15%;
+  right:5%;
+  /* background: linear-gradient(rgba(0,0,0,0.6),
+  rgba(0,0,0,0.6)); */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index:2;
+  padding:20px;
+  border-radius: 10px;
+  transform: translate(-50%,-50%);
+}
+
+.login-box{
+  width: 350px;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.login-box h1{
+  margin-bottom: 25px;
+  color: #13254b;
+}
+
+.login-box input{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.login-box button{
+  width: 100%;
+  padding: 12px;
+  background: #13254b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-box button:hover{
+  background: orange;
+}
+
+
+body {
+font-family: Arial;
+background: #f4f4f4;
+margin: 40px;
+}
+
+h1 {
+color: #333;
+}
+
+.btn {
+display: inline-block;
+margin-bottom: 20px;
+padding: 10px 15px;
+background: blue;
+color: white;
+text-decoration: none;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+background: white;
+}
+
+th, td {
+border: 1px solid #ddd;
+padding: 12px;
+}
+
+th {
+background: #333;
+color: white;
+}
+
+form {
+margin-top: 20px;
+}
+
+input {
+display: block;
+width: 300px;
+padding: 10px;
+margin-bottom: 15px;
+}
+
+button {
+padding: 10px 15px;
+background: red;
+color: white;
+border: none;
+cursor: pointer;
+}
+
+a {
+text-decoration: none;
+margin-right: 10px;
+}
+/* Loader CSS */
+
+/* Loader Background */
+#loader{
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.4);
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+/* 3 Dots Circle Loader */
+.dots-loader{
+  position: relative;
+  width: 60px;
+  height: 60px;
+
+  animation: rotate 1s linear infinite;
+}
+
+.dots-loader span{
+  position: absolute;
+
+  width: 14px;
+  height: 14px;
+
+  background: navy;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+/* Top Dot */
+.dots-loader span:nth-child(1){
+  top: 0;
+  left: 23px;
+}
+
+/* Right Dot */
+.dots-loader span:nth-child(2){
+  top: 23px;
+  right: 0;
+}
+
+/* Bottom Dot */
+.dots-loader span:nth-child(3){
+  bottom: 0;
+  left: 23px;
+}
+
+/* Rotation */
+@keyframes rotate{
+  100%{
+      transform: rotate(360deg);
+  }
+}
+
+/* About Page */
+
+/* ABOUT PAGE ONLY */
+
+.about-container{
+  width: 70%;
+  margin: 80px auto;
+  padding: 40px;
+  background: rgba(0,0,0,0.7);
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+.about-container h1{
+  font-size: 45px;
+  color: orange;
+  margin-bottom: 25px;
+}
+
+.about-container p{
+  font-size: 20px;
+  line-height: 35px;
+  margin-bottom: 20px;
+}
+
+.about-container a{
+  display: inline-block;
+  padding: 12px 25px;
+  background: orange;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.about-container a:hover{
+  background: darkorange;
+  transform: scale(1.05);
+}
+/** {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background: #f4f4f4;
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+  }
+  
+  /* Top Bar */
+  /*.top-bar {
+    background: #0d1b3d;
+    color: white;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .top-bar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+  }
+  
+  .top-bar a:hover {
+    color: orange;
+  }*/
+  
+  /* Header */
+  /*.main-header {
+    background: #13254b;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .logo-section h1 {
+    font-size: 35px;
+    font-weight: bold;
+  }
+  
+  .logo-section p {
+    margin-top: 5px;
+    font-size: 14px;
+  }
+  
+  .logo img {
+    width: 120px;
+  }
+  
+  .punjabi-title h2 {
+    font-size: 32px;
+  }*/
+  
+  /* Navbar */
+  /*.navbar {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  .navbar a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+  }
+  
+  .navbar a:hover {
+    color: #0d1b3d;
+  }*/
+  
+  /* Notice Strip */
+  /*.notice-strip {
+    background: orange;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+  }
+  
+  /* Hero Section */
+  /*.hero {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5),url('../images/campus photo.jpg'));
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+  }
+  
+  .overlay {
+    position: absolute;
+    top: 30%;
+    left:50%;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+    transform: translate(-50%,-50%);
+    margin: 0;
+    padding: 0;
+    text-shadow: 2px 2px 10px black;
+    z-index:1;
+  }
+  
+  .overlay h3 {
+    font-size: 45px;
+  }
+  
+  .overlay p {
+    font-size: 22px;
+  }
+  
+  .overlay h1 {
+    font-size: 55px;
+  }
+  .hero image{
+    display: block;
+    width:100%;
+    height: auto;
+    background-color: rgba(0,0,0,0.7);
+    filter: brightness(40%);
+  }*/
+  
+  /* Responsive */
+  /*@media(max-width: 768px) {
+  
+    .main-header {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .navbar {
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+  
+    .overlay h1 {
+      font-size: 35px;
+    }
+  
+    .overlay h3 {
+      font-size: 28px;
+    }
+  }
+  /* LOGIN SECTION */
+
+/*.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.login-page .login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.login-page .login-box {
+    width: 380px;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-page .login-box h1 {
+    text-align: center;
+    color: #1e3c72;
+}
+
+.login-page .login-box input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.login-page .login-box button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #2a5298;
+    color: white;
+    cursor: pointer;
+}*/
